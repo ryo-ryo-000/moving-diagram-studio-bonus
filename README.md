@@ -13,7 +13,8 @@ Meta Muse・Grok Bot・ChatGPT Dots・Gemini のどれに渡してもそのま�
 | :--- | :--- | :--- | :--- |
 | **v2.0（最新）** | 2026-12-20 | **[moving-diagram-studio-v2.zip をダウンロード](https://github.com/ryo-ryo-000/moving-diagram-studio-bonus/releases/latest/download/moving-diagram-studio-v2.zip)** | 10秒ループ・Gemini対応・5レイアウト型・自動余白チェック・紛らわしい略語チェック・継続依頼のヒアリング省略 |
 
-> 💡 リンクをクリックすると ZIP ファイルがそのままダウンロードされます。うまく開かない場合は、右側の **[Releases 一覧](https://github.com/ryo-ryo-000/moving-diagram-studio-bonus/releases)** から最新版を選んでください。
+> 💡 リンクをクリックするとパスワード付き ZIP ファイルがダウンロードされます。**解凍（展開）するときに、購入ページの有料部分に記載された「合言葉」を入力してください。**
+> うまく開かない場合は、右側の **[Releases 一覧](https://github.com/ryo-ryo-000/moving-diagram-studio-bonus/releases)** から最新版を選んでください。
 
 ---
 
